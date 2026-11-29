@@ -9,6 +9,8 @@ practice/
 ├── usestate-hook/            # Deep-dive into useState with numbers, booleans, and strings (Port 5176)
 ├── conditional-rendering/    # Login/Logout conditional rendering with ternary & && (Port 5177)
 ├── event-handling/           # Event handlers, reference vs invocation, SyntheticEvent, preventDefault (Port 5178)
+├── useeffect-hook/           # Side effects, timers, window listeners, cleanup on unmount (Port 5179)
+├── usecontext-hook/          # Global state, eliminating prop drilling with createContext/Provider (Port 5180)
 └── day-1-to-5-curriculum/    # Daily practice curriculum (Day 1 to Day 5 full exercises & solutions)
 ```
 
@@ -51,7 +53,21 @@ npm run dev
 # Open http://localhost:5178/
 ```
 
-### 6. Day 1 to 5 Curriculum
+### 6. useEffect Hook
+```bash
+cd useeffect-hook
+npm run dev
+# Open http://localhost:5179/
+```
+
+### 7. useContext Hook
+```bash
+cd usecontext-hook
+npm run dev
+# Open http://localhost:5180/
+```
+
+### 8. Day 1 to 5 Curriculum
 ```bash
 cd day-1-to-5-curriculum
 npm run dev
