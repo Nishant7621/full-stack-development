@@ -11,6 +11,7 @@ practice/
 ├── event-handling/           # Event handlers, reference vs invocation, SyntheticEvent, preventDefault (Port 5178)
 ├── useeffect-hook/           # Side effects, timers, window listeners, cleanup on unmount (Port 5179)
 ├── usecontext-hook/          # Global state, eliminating prop drilling with createContext/Provider (Port 5180)
+├── react-routing/            # React Router DOM: NavLink, Link, useParams, useNavigate, Outlet, 404 (Port 5181)
 └── day-1-to-5-curriculum/    # Daily practice curriculum (Day 1 to Day 5 full exercises & solutions)
 ```
 
@@ -67,7 +68,14 @@ npm run dev
 # Open http://localhost:5180/
 ```
 
-### 8. Day 1 to 5 Curriculum
+### 8. React Routing
+```bash
+cd react-routing
+npm run dev
+# Open http://localhost:5181/
+```
+
+### 9. Day 1 to 5 Curriculum
 ```bash
 cd day-1-to-5-curriculum
 npm run dev
